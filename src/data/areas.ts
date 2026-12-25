@@ -1,0 +1,17 @@
+export const KARACHI_AREAS = [
+  { id: "gulshan", name: "Gulshan-e-Iqbal", group: "A" },
+  { id: "johar", name: "Gulistan-e-Johar", group: "A" },
+  { id: "north-nazimabad", name: "North Nazimabad", group: "B" },
+  { id: "nazimabad", name: "Nazimabad", group: "C" },
+  { id: "dha", name: "DHA", group: "B" },
+  { id: "clifton", name: "Clifton", group: "B" },
+  { id: "korangi", name: "Korangi", group: "C" },
+  { id: "landhi", name: "Landhi", group: "C" },
+  { id: "malir", name: "Malir", group: "D" },
+  { id: "orangi", name: "Orangi Town", group: "D" },
+  { id: "surjani", name: "Surjani Town", group: "D" },
+  { id: "north-karachi", name: "North Karachi", group: "A" },
+  { id: "gadap", name: "Gadap Town", group: "D" },
+  { id: "baldia", name: "Baldia Town", group: "C" },
+  { id: "saddar", name: "Saddar", group: "B" },
+];
